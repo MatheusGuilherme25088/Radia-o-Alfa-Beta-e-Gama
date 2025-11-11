@@ -1,0 +1,230 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+
+.conteudo {
+    padding-top: 60px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li{
+    display: inline;
+    margin:0 10px;
+}
+
+nav ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 14px;
+    padding: 5px 10px;
+}
+
+nav ul li a:hover{
+    color:#280fe6;
+    cursor: pointer;
+}
+
+header{
+    background: #3b2e2e;
+    padding: 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    height: 100px;
+    width: 100%;
+    z-index: 1000;
+}
+
+.container{
+    text-align: center;
+    padding: 2em;
+    margin: 0rem;
+    background: #f7f7f7;
+    box-shadow:0 10px 10px rgba(0, 0, 0, 0.1);
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Foto-Perfil{
+    width: 450px;
+    height: 450px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 5px solid #2f269a;
+}
+
+.Informações h1{
+    font-family: Verdana;
+    font-size:45px;
+    color: #000000;
+}
+
+.Informações h3{
+    font-weight:normal;
+    margin-top: 1.25rem;
+    color: #413072;
+}
+
+.Informações p {
+    margin-top: 0.8rem;
+    color: #555;
+}
+
+.Filme{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5rem;
+    margin-block-end: 2rem;
+}
+
+.text{
+    margin: 2rem;
+    margin-left: 5rem;
+    margin-right: 5rem;
+}
+
+.text p{
+    margin-top: 1rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    line-height: 2.0;
+    text-indent: 2rem;
+    text-align: justify;
+}
+
+.text h1{
+    text-align: center;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.bloco {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 6);
+}
+
+#pagina2 .cartao {
+    margin-top: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: inline-block;
+    width: 840px;
+    height: 760px;
+    vertical-align: top;
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-left: 300px;
+    margin-right: 20px;
+}
+
+.cartao{
+    margin-top: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: inline-block;
+    width: 420px;
+    font-size:16.7px;
+    height: 480px;
+    vertical-align: top;
+    background-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.cartao:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.cartao img{
+    width: 100%;
+    height: 60%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.cartao h3{
+    margin-top: 15px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.cartao p{
+    margin-top: 10px;
+    color: #555;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.contato{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: whitesmoke;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.contato p{
+    margin-top: 1rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    line-height: 2.0;
+    text-indent: 1rem;
+    text-align: justify;
+}
+
+.rodape{
+    text-align: center;
+    padding: 2rem;
+    margin-top: 2rem;
+    background: #2c3e50;
+    color: white;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.rodape h3{
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.rodape p{
+    color: #ecf0f1;
+    margin: 0.5rem 0;
+}
+
+section {
+    min-height: 100vh;
+    padding: 2rem 0;
+}
+
+.container1 {
+    min-height: 80vh;
+    padding: 2rem;
+}
